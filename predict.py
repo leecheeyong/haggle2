@@ -1,4 +1,4 @@
-  """Reads test.csv and writes predictions.csv (project_id, hours_spent).
+"""Reads test.csv and writes predictions.csv (project_id, hours_spent).
 
 Uses model_bundle.joblib if it loads and works. Otherwise it retrains
 from train.csv with the same four models and equal weights.
